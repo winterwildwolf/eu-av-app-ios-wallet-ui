@@ -31,6 +31,8 @@ public final class StartupRouter {
           )
         )
       ).eraseToAnyView()
+    case .unsupportedDevice:
+      UnsupportedDeviceView().eraseToAnyView()
     }
   }
 }

@@ -20,7 +20,8 @@ import MdocDataModel18013
 import WalletStorage
 import SwiftUI
 import DcApi18013AnnexC
-import feature_common
+import LongfellowZkp
+import Combine
 
 @MainActor
 class RequestAuthorizationViewModel: ObservableObject {
@@ -32,6 +33,7 @@ class RequestAuthorizationViewModel: ObservableObject {
   // MARK: - Dependencies
   private let dcApiHandler: DcApiHandler
   private let context: ISO18013MobileDocumentRequestContext?
+  private var dcApiResponseData: Data?
 
   // MARK: - Initialization
   init(context: ISO18013MobileDocumentRequestContext?,
@@ -47,7 +49,7 @@ class RequestAuthorizationViewModel: ObservableObject {
         return
       }
 
-      let (set, _, rn) = try await dcApiHandler.validateRequest(context.request)
+      let (_, set, _, rn) = try await dcApiHandler.validateRequest(context.request)
       requestSet = set
       websiteName = context.requestingWebsiteOrigin?.absoluteString ?? rn ?? "Website name not available"
 
@@ -56,59 +58,57 @@ class RequestAuthorizationViewModel: ObservableObject {
     }
   }
 
-  func acceptVerification() async throws {
+  func acceptVerification() async {
     guard let context else {
-      throw NSError(domain: "RequestAuthorizationViewModel",
-                    code: -1,
-                    userInfo: [NSLocalizedDescriptionKey: "Context is not available"])
+      errorMessage = "Context is not available"
+      return
     }
 
-    try await context.sendResponse { rawRequest in
-      try await self.dcApiHandler.validateConsistency(request: context.request, rawRequest: rawRequest)
-      try await self.dcApiHandler.validateRawRequest(rawRequest: rawRequest)
-
-      let responseData = try await self.dcApiHandler.buildAndEncryptResponse(
-        rawRequest: rawRequest,
-        originUrl: context.requestingWebsiteOrigin?.absoluteString
-      )
-
-      return ISO18013MobileDocumentResponse(responseData: responseData)
+    do {
+      try await context.sendResponse { rawRequest in
+        try await self.dcApiHandler.validateConsistency(request: context.request, rawRequest: rawRequest)
+        return try await self.sendResponse(rawRequest, context.requestingWebsiteOrigin?.absoluteString)
+      }
+    } catch {
+      errorMessage = String(describing: error)
     }
   }
 
   func cancelRequest() {
     context?.cancel()
   }
-  
+
   func extractAge(from key: String) -> Int? {
       key.split(separator: "_").last.flatMap { Int($0) }
   }
 
   // MARK: - Helper Methods
-  func createBiometryConfig(routerHost: RouterHost) -> UIConfig.Biometry {
-    UIConfig.Biometry(
-      navigationTitle: .custom(""),
-      displayLogo: false,
-      title: .custom(""),
-      caption: .issuanceDocumentOfferDescription,
-      quickPinOnlyCaption: .custom(""),
-      navigationSuccessType: nil,
-      navigationBackType: .pop,
-      isPreAuthorization: true,
-      shouldInitializeBiometricOnCreate: true,
-      onAuthResult: { [weak self] result in
-        guard let self = self else { return }
-
-        switch result {
-        case .success:
-          Task {
-            try await self.acceptVerification()
-            await routerHost.pop()
-          }
-        case .cancelled, .error:
-          break
-        }
-      }
+  func sendResponse(_ rawRequest: IdentityDocumentWebPresentmentRawRequest, _ originUrl: String?) async throws -> ISO18013MobileDocumentResponse {
+    dcApiResponseData = nil
+    var zkSystemRepository: ZkSystemRepository?
+    let systemVersion = UIDevice.current.systemVersion
+    let isIOS26 = systemVersion.hasPrefix("26")
+    
+    if isIOS26 {
+      // iOS 26 has extension memory limit, compute zk proof from iOS (work around)
+      // Delegate ZKP computation to the main app via shared storage and silent push
+      // see ZKP Proof Calculation via Silent Push section above
+    } else {
+      // iOS 27+ has enough memory, compute in ZK Proof directly in extension
+      zkSystemRepository = Self.makeZkSystemRepository()
+    }
+    
+    let responseData = try await dcApiHandler.buildAndEncryptResponse(
+      rawRequest: rawRequest,
+      originUrl: originUrl,
+      zkSystemRepository: zkSystemRepository
     )
+    
+    return ISO18013MobileDocumentResponse(responseData: responseData)
+  }
+
+  static func makeZkSystemRepository() -> ZkSystemRepository {
+    let circuits = LongfellowZkSystem.enumerateLongfellowCircuits()
+    return ZkSystemRepository(systems: [LongfellowZkSystem(circuits: circuits)])
   }
 }

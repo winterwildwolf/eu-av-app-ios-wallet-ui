@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2025 European Commission
+ * Copyright (c) 2026 European Commission
  *
  * Licensed under the EUPL, Version 1.2 or - as soon they will be approved by the European
  * Commission - subsequent versions of the EUPL (the "Licence"); You may not use this work
@@ -26,22 +26,20 @@ public protocol KeyChainController: Sendable {
   func getValue(key: KeyChainWrapper) -> String?
   func getData(key: KeyChainWrapper) -> Data?
   func removeObject(key: KeyChainWrapper)
-  func validateKeyChainBiometry() throws
-  func clearKeyChainBiometry()
   func clear()
 }
 
-public final class KeyChainControllerImpl: KeyChainController {
+final class KeyChainControllerImpl: KeyChainController {
+
   private let keyChain: Keychain
 
-  public init() {
-    let accessGroup = KeyChainControllerImpl.getKeychainAccessGroup()
-    keyChain = Keychain(service: Bundle.getDocumentStorageServiceName(),
-                        accessGroup: accessGroup)
-      .accessibility(.whenUnlocked)
+  init(configLogic: ConfigLogic) {
+    keyChain = Keychain(
+      service: configLogic.keyChainConfig.documentStorageServiceName,
+      accessGroup: configLogic.keyChainConfig.keychainAccessGroup
+    )
+    .accessibility(.whenPasscodeSetThisDeviceOnly)
   }
-
-  private let biometryKey = "eu.europa.ec.euidi.biometric.access"
 
   public func storeValue(key: KeyChainWrapper, value: String) {
     keyChain[key.value] = value
@@ -63,43 +61,7 @@ public final class KeyChainControllerImpl: KeyChainController {
     try? keyChain.remove(key.value)
   }
 
-  public func validateKeyChainBiometry() throws {
-    try setBiometricKey()
-    try isBiometricKeyValid()
-  }
-
-  public func clearKeyChainBiometry() {
-    try? self.keyChain.remove(self.biometryKey)
-  }
-
   public func clear() {
     try? keyChain.removeAll()
-  }
-}
-
-private extension KeyChainControllerImpl {
-  func setBiometricKey() throws {
-    try self.keyChain
-      .accessibility(
-        .whenPasscodeSetThisDeviceOnly,
-        authenticationPolicy: [.biometryAny]
-      )
-      .set(UUID().uuidString, key: self.biometryKey)
-  }
-
-  func isBiometricKeyValid() throws {
-
-    let item = try self.keyChain
-      .get(self.biometryKey)
-
-    if item != nil {
-      clearKeyChainBiometry()
-    }
-  }
-}
-
-extension KeyChainController {
-  static func getKeychainAccessGroup() -> String {
-    return Bundle.getKeychainAccessGroup()
   }
 }

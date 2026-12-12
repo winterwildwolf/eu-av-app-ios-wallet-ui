@@ -14,22 +14,22 @@
 		2E54D1222ED723CE00AA7346 /* logic-core in Frameworks */ = {isa = PBXBuildFile; productRef = 2E54D1212ED723CE00AA7346 /* logic-core */; };
 		2EA768A12EC9A6F0007F5DED /* DigitalCredentialProvider.appex in Embed ExtensionKit Extensions */ = {isa = PBXBuildFile; fileRef = 2EA7689A2EC9A6F0007F5DED /* DigitalCredentialProvider.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		2EFE167A2ED9918100D45861 /* DcApi18013AnnexC in Frameworks */ = {isa = PBXBuildFile; productRef = 2EFE16792ED9918100D45861 /* DcApi18013AnnexC */; };
+		76268F7E2FE9090B0008901D /* DcApi18013AnnexC in Frameworks */ = {isa = PBXBuildFile; productRef = 76268F7D2FE9090B0008901D /* DcApi18013AnnexC */; };
+		76268FA62FE911CD0008901D /* 6_2_4025_2945_b4bb6f01b7043f4f51d8302a30b36e3d4d2d0efc3c24557ab9212ad524a9764e in Resources */ = {isa = PBXBuildFile; fileRef = 76268FA32FE911CD0008901D /* 6_2_4025_2945_b4bb6f01b7043f4f51d8302a30b36e3d4d2d0efc3c24557ab9212ad524a9764e */; };
+		76268FA72FE911CD0008901D /* 6_4_4283_2945_c70b5f44a1365c53847eb8948ad5b4fdc224251a2bc02d958c84c862823c49d6 in Resources */ = {isa = PBXBuildFile; fileRef = 76268FA52FE911CD0008901D /* 6_4_4283_2945_c70b5f44a1365c53847eb8948ad5b4fdc224251a2bc02d958c84c862823c49d6 */; };
+		76268FA82FE911CD0008901D /* 6_3_4121_2945_b2211223b954b34a1081e3fbf71b8ea2de28efc888b4be510f532d6ba76c2010 in Resources */ = {isa = PBXBuildFile; fileRef = 76268FA42FE911CD0008901D /* 6_3_4121_2945_b2211223b954b34a1081e3fbf71b8ea2de28efc888b4be510f532d6ba76c2010 */; };
+		76268FA92FE911CD0008901D /* 6_1_4096_2945_137e5a75ce72735a37c8a72da1a8a0a5df8d13365c2ae3d2c2bd6a0e7197c7c6 in Resources */ = {isa = PBXBuildFile; fileRef = 76268FA22FE911CD0008901D /* 6_1_4096_2945_137e5a75ce72735a37c8a72da1a8a0a5df8d13365c2ae3d2c2bd6a0e7197c7c6 */; };
+		76268FAA2FE911CD0008901D /* 6_2_4025_2945_b4bb6f01b7043f4f51d8302a30b36e3d4d2d0efc3c24557ab9212ad524a9764e in Resources */ = {isa = PBXBuildFile; fileRef = 76268FA32FE911CD0008901D /* 6_2_4025_2945_b4bb6f01b7043f4f51d8302a30b36e3d4d2d0efc3c24557ab9212ad524a9764e */; };
+		76268FAB2FE911CD0008901D /* 6_4_4283_2945_c70b5f44a1365c53847eb8948ad5b4fdc224251a2bc02d958c84c862823c49d6 in Resources */ = {isa = PBXBuildFile; fileRef = 76268FA52FE911CD0008901D /* 6_4_4283_2945_c70b5f44a1365c53847eb8948ad5b4fdc224251a2bc02d958c84c862823c49d6 */; };
+		76268FAC2FE911CD0008901D /* 6_3_4121_2945_b2211223b954b34a1081e3fbf71b8ea2de28efc888b4be510f532d6ba76c2010 in Resources */ = {isa = PBXBuildFile; fileRef = 76268FA42FE911CD0008901D /* 6_3_4121_2945_b2211223b954b34a1081e3fbf71b8ea2de28efc888b4be510f532d6ba76c2010 */; };
+		76268FAD2FE911CD0008901D /* 6_1_4096_2945_137e5a75ce72735a37c8a72da1a8a0a5df8d13365c2ae3d2c2bd6a0e7197c7c6 in Resources */ = {isa = PBXBuildFile; fileRef = 76268FA22FE911CD0008901D /* 6_1_4096_2945_137e5a75ce72735a37c8a72da1a8a0a5df8d13365c2ae3d2c2bd6a0e7197c7c6 */; };
+		7653F1DB2FE9A0370086994F /* LongfellowZkp in Frameworks */ = {isa = PBXBuildFile; productRef = 7653F1DA2FE9A0370086994F /* LongfellowZkp */; };
 		EE3062342E586862007BDAF6 /* SecurityExtensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE3062332E58685C007BDAF6 /* SecurityExtensions.swift */; };
 		EE4ECF952DED964500C82928 /* av_cert.der in Resources */ = {isa = PBXBuildFile; fileRef = EE4ECF942DED964500C82928 /* av_cert.der */; };
 		F02921632B8E07870076A58B /* WalletDemoRelease.xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = F02921612B8E07870076A58B /* WalletDemoRelease.xcconfig */; };
 		F02921642B8E07870076A58B /* WalletDevRelease.xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = F02921622B8E07870076A58B /* WalletDevRelease.xcconfig */; };
-		F02AE38F2BA6E45F00C25C59 /* logic-assembly in Resources */ = {isa = PBXBuildFile; fileRef = F02AE38E2BA6E45F00C25C59 /* logic-assembly */; };
 		F02AE3912BA6E59600C25C59 /* logic-assembly in Frameworks */ = {isa = PBXBuildFile; productRef = F02AE3902BA6E59600C25C59 /* logic-assembly */; };
 		F0394F632EE9FD3100098E43 /* r45_staging.der in Resources */ = {isa = PBXBuildFile; fileRef = F0394F622EE9FD3100098E43 /* r45_staging.der */; };
-		F05E9F382AFABBC200891E8F /* feature-presentation in Resources */ = {isa = PBXBuildFile; fileRef = F05E9F372AFABBC200891E8F /* feature-presentation */; };
-		F06325102AC598370004601F /* logic-test in Resources */ = {isa = PBXBuildFile; fileRef = F063250F2AC598370004601F /* logic-test */; };
-		F06325122AC59AF50004601F /* feature-test in Resources */ = {isa = PBXBuildFile; fileRef = F06325112AC59AF50004601F /* feature-test */; };
-		F069CC402AFAC0AD0033AAC5 /* feature-issuance in Resources */ = {isa = PBXBuildFile; fileRef = F069CC3E2AFAC0AD0033AAC5 /* feature-issuance */; };
-		F069CC412AFAC0AD0033AAC7 /* mrz-reader in Resources */ = {isa = PBXBuildFile; fileRef = F069CC3F2AFAC0AD0033AAC6 /* mrz-reader */; };
-		F0A013982AC35ECA00065EAD /* logic-business in Resources */ = {isa = PBXBuildFile; fileRef = F0A013922AC35ECA00065EAD /* logic-business */; };
-		F0A013992AC35ECA00065EAD /* logic-api in Resources */ = {isa = PBXBuildFile; fileRef = F0A013932AC35ECA00065EAD /* logic-api */; };
-		F0A0139A2AC35ECA00065EAD /* feature-startup in Resources */ = {isa = PBXBuildFile; fileRef = F0A013942AC35ECA00065EAD /* feature-startup */; };
-		F0A0139C2AC35ECA00065EAD /* logic-ui in Resources */ = {isa = PBXBuildFile; fileRef = F0A013962AC35ECA00065EAD /* logic-ui */; };
 		F0A984762DA917130051A4DB /* pidissuerca02_ut.der in Resources */ = {isa = PBXBuildFile; fileRef = F0A984752DA917130051A4DB /* pidissuerca02_ut.der */; };
 		F0A984772DA917130051A4DB /* pidissuerca02_nl.der in Resources */ = {isa = PBXBuildFile; fileRef = F0A984732DA917130051A4DB /* pidissuerca02_nl.der */; };
 		F0A984782DA917130051A4DB /* pidissuerca02_cz.der in Resources */ = {isa = PBXBuildFile; fileRef = F0A9846F2DA917130051A4DB /* pidissuerca02_cz.der */; };
@@ -37,8 +37,6 @@
 		F0A9847A2DA917130051A4DB /* pidissuerca02_ee.der in Resources */ = {isa = PBXBuildFile; fileRef = F0A984702DA917130051A4DB /* pidissuerca02_ee.der */; };
 		F0A9847B2DA917130051A4DB /* pidissuerca02_lu.der in Resources */ = {isa = PBXBuildFile; fileRef = F0A984722DA917130051A4DB /* pidissuerca02_lu.der */; };
 		F0A9847C2DA917130051A4DB /* pidissuerca02_eu.der in Resources */ = {isa = PBXBuildFile; fileRef = F0A984712DA917130051A4DB /* pidissuerca02_eu.der */; };
-		F0BFE9B72AD557290062826F /* feature-common in Resources */ = {isa = PBXBuildFile; fileRef = F0BFE9B62AD557290062826F /* feature-common */; };
-		F0C6207E2B6A6246007F903F /* logic-analytics in Resources */ = {isa = PBXBuildFile; fileRef = F0C6207D2B6A6246007F903F /* logic-analytics */; };
 		F12E940F2ABC6C000086EC93 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = F12E940E2ABC6C000086EC93 /* AppDelegate.swift */; };
 		F14907BC2ABAF54B00DDFE56 /* Application.swift in Sources */ = {isa = PBXBuildFile; fileRef = F14907BB2ABAF54B00DDFE56 /* Application.swift */; };
 		F14907C02ABAF55000DDFE56 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F14907BF2ABAF55000DDFE56 /* Assets.xcassets */; };
@@ -75,6 +73,10 @@
 		1198ECD72AC453F200F4E71A /* logic-resources */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = "logic-resources"; path = "Modules/logic-resources"; sourceTree = "<group>"; };
 		2EA7689A2EC9A6F0007F5DED /* DigitalCredentialProvider.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.extensionkit-extension"; includeInIndex = 0; path = DigitalCredentialProvider.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		2EEA0D152ED5EAD50025B324 /* AgeVerification.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = AgeVerification.entitlements; sourceTree = "<group>"; };
+		76268FA22FE911CD0008901D /* 6_1_4096_2945_137e5a75ce72735a37c8a72da1a8a0a5df8d13365c2ae3d2c2bd6a0e7197c7c6 */ = {isa = PBXFileReference; lastKnownFileType = file; path = 6_1_4096_2945_137e5a75ce72735a37c8a72da1a8a0a5df8d13365c2ae3d2c2bd6a0e7197c7c6; sourceTree = "<group>"; };
+		76268FA32FE911CD0008901D /* 6_2_4025_2945_b4bb6f01b7043f4f51d8302a30b36e3d4d2d0efc3c24557ab9212ad524a9764e */ = {isa = PBXFileReference; lastKnownFileType = file; path = 6_2_4025_2945_b4bb6f01b7043f4f51d8302a30b36e3d4d2d0efc3c24557ab9212ad524a9764e; sourceTree = "<group>"; };
+		76268FA42FE911CD0008901D /* 6_3_4121_2945_b2211223b954b34a1081e3fbf71b8ea2de28efc888b4be510f532d6ba76c2010 */ = {isa = PBXFileReference; lastKnownFileType = file; path = 6_3_4121_2945_b2211223b954b34a1081e3fbf71b8ea2de28efc888b4be510f532d6ba76c2010; sourceTree = "<group>"; };
+		76268FA52FE911CD0008901D /* 6_4_4283_2945_c70b5f44a1365c53847eb8948ad5b4fdc224251a2bc02d958c84c862823c49d6 */ = {isa = PBXFileReference; lastKnownFileType = file; path = 6_4_4283_2945_c70b5f44a1365c53847eb8948ad5b4fdc224251a2bc02d958c84c862823c49d6; sourceTree = "<group>"; };
 		EA887C042DE9D1C70087CB2F /* feature-av-dashboard */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = "feature-av-dashboard"; path = "Modules/feature-av-dashboard"; sourceTree = "<group>"; };
 		EE3062332E58685C007BDAF6 /* SecurityExtensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecurityExtensions.swift; sourceTree = "<group>"; };
 		EE4ECF942DED964500C82928 /* av_cert.der */ = {isa = PBXFileReference; lastKnownFileType = file; path = av_cert.der; sourceTree = "<group>"; };
@@ -94,7 +96,7 @@
 		F0A013932AC35ECA00065EAD /* logic-api */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = "logic-api"; path = "Modules/logic-api"; sourceTree = "<group>"; };
 		F0A013942AC35ECA00065EAD /* feature-startup */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = "feature-startup"; path = "Modules/feature-startup"; sourceTree = "<group>"; };
 		F0A013962AC35ECA00065EAD /* logic-ui */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = "logic-ui"; path = "Modules/logic-ui"; sourceTree = "<group>"; };
-		F0A0BE922AC35925002BE0F5 /* EudiWallet.xctestplan */ = {isa = PBXFileReference; lastKnownFileType = text; path = EudiWallet.xctestplan; sourceTree = "<group>"; };
+		F0A0BE922AC35925002BE0F5 /* AgeVerification.xctestplan */ = {isa = PBXFileReference; lastKnownFileType = text; path = AgeVerification.xctestplan; sourceTree = "<group>"; };
 		F0A9846F2DA917130051A4DB /* pidissuerca02_cz.der */ = {isa = PBXFileReference; lastKnownFileType = file; path = pidissuerca02_cz.der; sourceTree = "<group>"; };
 		F0A984702DA917130051A4DB /* pidissuerca02_ee.der */ = {isa = PBXFileReference; lastKnownFileType = file; path = pidissuerca02_ee.der; sourceTree = "<group>"; };
 		F0A984712DA917130051A4DB /* pidissuerca02_eu.der */ = {isa = PBXFileReference; lastKnownFileType = file; path = pidissuerca02_eu.der; sourceTree = "<group>"; };
@@ -147,13 +149,26 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				76268F7E2FE9090B0008901D /* DcApi18013AnnexC in Frameworks */,
 				F02AE3912BA6E59600C25C59 /* logic-assembly in Frameworks */,
+				7653F1DB2FE9A0370086994F /* LongfellowZkp in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		76268FA12FE911B30008901D /* longfellow-libzk-v1 */ = {
+			isa = PBXGroup;
+			children = (
+				76268FA22FE911CD0008901D /* 6_1_4096_2945_137e5a75ce72735a37c8a72da1a8a0a5df8d13365c2ae3d2c2bd6a0e7197c7c6 */,
+				76268FA32FE911CD0008901D /* 6_2_4025_2945_b4bb6f01b7043f4f51d8302a30b36e3d4d2d0efc3c24557ab9212ad524a9764e */,
+				76268FA42FE911CD0008901D /* 6_3_4121_2945_b2211223b954b34a1081e3fbf71b8ea2de28efc888b4be510f532d6ba76c2010 */,
+				76268FA52FE911CD0008901D /* 6_4_4283_2945_c70b5f44a1365c53847eb8948ad5b4fdc224251a2bc02d958c84c862823c49d6 */,
+			);
+			path = "longfellow-libzk-v1";
+			sourceTree = "<group>";
+		};
 		F09E1EA02AC33A6800779C25 /* Config */ = {
 			isa = PBXGroup;
 			children = (
@@ -185,10 +200,11 @@
 			isa = PBXGroup;
 			children = (
 				2EEA0D152ED5EAD50025B324 /* AgeVerification.entitlements */,
-				F0A0BE922AC35925002BE0F5 /* EudiWallet.xctestplan */,
+				F0A0BE922AC35925002BE0F5 /* AgeVerification.xctestplan */,
 				F14907BA2ABAF54B00DDFE56 /* Wallet */,
-				F14908692ABC467600DDFE56 /* Packages */,
 				2EA7689B2EC9A6F0007F5DED /* DigitalCredentialProvider */,
+				76268FA12FE911B30008901D /* longfellow-libzk-v1 */,
+				F14908692ABC467600DDFE56 /* Packages */,
 				F14907B92ABAF54B00DDFE56 /* Products */,
 				F14908182ABC3D0400DDFE56 /* Frameworks */,
 			);
@@ -306,6 +322,8 @@
 			name = AgeVerification;
 			packageProductDependencies = (
 				F02AE3902BA6E59600C25C59 /* logic-assembly */,
+				76268F7D2FE9090B0008901D /* DcApi18013AnnexC */,
+				7653F1DA2FE9A0370086994F /* LongfellowZkp */,
 			);
 			productName = "EUDI Reference App";
 			productReference = F14907B82ABAF54B00DDFE56 /* AgeVerification.app */;
@@ -347,6 +365,7 @@
 				2E54D11D2ED7019500AA7346 /* XCLocalSwiftPackageReference "Modules/logic-assembly" */,
 				2E54D1202ED723CE00AA7346 /* XCLocalSwiftPackageReference "Modules/logic-core" */,
 				2EFE16782ED9918100D45861 /* XCRemoteSwiftPackageReference "av-lib-ios-w3c-dc-api" */,
+				7653F1D92FE9A0370086994F /* XCRemoteSwiftPackageReference "av-lib-ios-longfellow-zkp" */,
 			);
 			productRefGroup = F14907B92ABAF54B00DDFE56 /* Products */;
 			projectDirPath = "";
@@ -363,6 +382,10 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				76268FAA2FE911CD0008901D /* 6_2_4025_2945_b4bb6f01b7043f4f51d8302a30b36e3d4d2d0efc3c24557ab9212ad524a9764e in Resources */,
+				76268FAB2FE911CD0008901D /* 6_4_4283_2945_c70b5f44a1365c53847eb8948ad5b4fdc224251a2bc02d958c84c862823c49d6 in Resources */,
+				76268FAC2FE911CD0008901D /* 6_3_4121_2945_b2211223b954b34a1081e3fbf71b8ea2de28efc888b4be510f532d6ba76c2010 in Resources */,
+				76268FAD2FE911CD0008901D /* 6_1_4096_2945_137e5a75ce72735a37c8a72da1a8a0a5df8d13365c2ae3d2c2bd6a0e7197c7c6 in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -370,33 +393,25 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				F02AE38F2BA6E45F00C25C59 /* logic-assembly in Resources */,
-				F06325122AC59AF50004601F /* feature-test in Resources */,
 				F14907C32ABAF55000DDFE56 /* Preview Assets.xcassets in Resources */,
 				EE4ECF952DED964500C82928 /* av_cert.der in Resources */,
-				F0A013982AC35ECA00065EAD /* logic-business in Resources */,
-				F069CC402AFAC0AD0033AAC5 /* feature-issuance in Resources */,
-				F069CC412AFAC0AD0033AAC7 /* mrz-reader in Resources */,
 				F14907C02ABAF55000DDFE56 /* Assets.xcassets in Resources */,
-				F06325102AC598370004601F /* logic-test in Resources */,
-				F0C6207E2B6A6246007F903F /* logic-analytics in Resources */,
 				F02921632B8E07870076A58B /* WalletDemoRelease.xcconfig in Resources */,
 				F1CACAE02AC3097100B40DED /* WalletDev.xcconfig in Resources */,
 				F0394F632EE9FD3100098E43 /* r45_staging.der in Resources */,
-				F0A013992AC35ECA00065EAD /* logic-api in Resources */,
-				F0A0139A2AC35ECA00065EAD /* feature-startup in Resources */,
 				F1CACAE22AC3098C00B40DED /* WalletDemo.xcconfig in Resources */,
-				F0BFE9B72AD557290062826F /* feature-common in Resources */,
 				F0A984762DA917130051A4DB /* pidissuerca02_ut.der in Resources */,
 				F0A984772DA917130051A4DB /* pidissuerca02_nl.der in Resources */,
 				F0A984782DA917130051A4DB /* pidissuerca02_cz.der in Resources */,
+				76268FA62FE911CD0008901D /* 6_2_4025_2945_b4bb6f01b7043f4f51d8302a30b36e3d4d2d0efc3c24557ab9212ad524a9764e in Resources */,
+				76268FA72FE911CD0008901D /* 6_4_4283_2945_c70b5f44a1365c53847eb8948ad5b4fdc224251a2bc02d958c84c862823c49d6 in Resources */,
+				76268FA82FE911CD0008901D /* 6_3_4121_2945_b2211223b954b34a1081e3fbf71b8ea2de28efc888b4be510f532d6ba76c2010 in Resources */,
+				76268FA92FE911CD0008901D /* 6_1_4096_2945_137e5a75ce72735a37c8a72da1a8a0a5df8d13365c2ae3d2c2bd6a0e7197c7c6 in Resources */,
 				F0A984792DA917130051A4DB /* pidissuerca02_pt.der in Resources */,
 				F0A9847A2DA917130051A4DB /* pidissuerca02_ee.der in Resources */,
 				F0A9847B2DA917130051A4DB /* pidissuerca02_lu.der in Resources */,
 				F0A9847C2DA917130051A4DB /* pidissuerca02_eu.der in Resources */,
-				F0A0139C2AC35ECA00065EAD /* logic-ui in Resources */,
 				F02921642B8E07870076A58B /* WalletDevRelease.xcconfig in Resources */,
-				F05E9F382AFABBC200891E8F /* feature-presentation in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -501,7 +516,7 @@
 					"@executable_path/../../Frameworks",
 				);
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
-				MARKETING_VERSION = 2026.4.2;
+				MARKETING_VERSION = 2026.10.1;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -592,7 +607,7 @@
 					"@executable_path/../../Frameworks",
 				);
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
-				MARKETING_VERSION = 2026.4.2;
+				MARKETING_VERSION = 2026.10.1;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -677,7 +692,7 @@
 					"@executable_path/../../Frameworks",
 				);
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
-				MARKETING_VERSION = 2026.4.2;
+				MARKETING_VERSION = 2026.10.1;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				PRODUCT_BUNDLE_IDENTIFIER = tsi.com.scytales.av.dev.digitalcredentialprovider;
@@ -761,7 +776,7 @@
 					"@executable_path/../../Frameworks",
 				);
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
-				MARKETING_VERSION = 2026.4.2;
+				MARKETING_VERSION = 2026.10.1;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				PRODUCT_BUNDLE_IDENTIFIER = com.scytales.av.digitalcredentialprovider;
@@ -873,7 +888,7 @@
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
 				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -881,7 +896,7 @@
 					"@executable_path/Frameworks",
 				);
 				MACOSX_DEPLOYMENT_TARGET = 26.0;
-				MARKETING_VERSION = 2026.4.2;
+				MARKETING_VERSION = 2026.10.1;
 				PRODUCT_BUNDLE_IDENTIFIER = tsi.com.scytales.av;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
@@ -983,7 +998,7 @@
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
 				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -991,7 +1006,7 @@
 					"@executable_path/Frameworks",
 				);
 				MACOSX_DEPLOYMENT_TARGET = 26.0;
-				MARKETING_VERSION = 2026.4.2;
+				MARKETING_VERSION = 2026.10.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.scytales.av;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
@@ -1158,7 +1173,7 @@
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
 				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -1166,7 +1181,7 @@
 					"@executable_path/Frameworks",
 				);
 				MACOSX_DEPLOYMENT_TARGET = 26.0;
-				MARKETING_VERSION = 2026.4.2;
+				MARKETING_VERSION = 2026.10.1;
 				PRODUCT_BUNDLE_IDENTIFIER = tsi.com.scytales.av.dev;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
@@ -1212,7 +1227,7 @@
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
 				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -1220,7 +1235,7 @@
 					"@executable_path/Frameworks",
 				);
 				MACOSX_DEPLOYMENT_TARGET = 26.0;
-				MARKETING_VERSION = 2026.4.2;
+				MARKETING_VERSION = 2026.10.1;
 				PRODUCT_BUNDLE_IDENTIFIER = tsi.com.scytales.av.dev;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
@@ -1304,8 +1319,16 @@
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/eu-digital-identity-wallet/av-lib-ios-w3c-dc-api.git";
 			requirement = {
-				kind = upToNextMajorVersion;
-				minimumVersion = 0.3.0;
+				kind = exactVersion;
+				version = 0.20.1;
+			};
+		};
+		7653F1D92FE9A0370086994F /* XCRemoteSwiftPackageReference "av-lib-ios-longfellow-zkp" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/eu-digital-identity-wallet/av-lib-ios-longfellow-zkp";
+			requirement = {
+				kind = exactVersion;
+				version = 0.15.0;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
@@ -1335,6 +1358,16 @@
 			isa = XCSwiftPackageProductDependency;
 			package = 2EFE16782ED9918100D45861 /* XCRemoteSwiftPackageReference "av-lib-ios-w3c-dc-api" */;
 			productName = DcApi18013AnnexC;
+		};
+		76268F7D2FE9090B0008901D /* DcApi18013AnnexC */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 2EFE16782ED9918100D45861 /* XCRemoteSwiftPackageReference "av-lib-ios-w3c-dc-api" */;
+			productName = DcApi18013AnnexC;
+		};
+		7653F1DA2FE9A0370086994F /* LongfellowZkp */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7653F1D92FE9A0370086994F /* XCRemoteSwiftPackageReference "av-lib-ios-longfellow-zkp" */;
+			productName = LongfellowZkp;
 		};
 		F02AE3902BA6E59600C25C59 /* logic-assembly */ = {
 			isa = XCSwiftPackageProductDependency;

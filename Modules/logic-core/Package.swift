@@ -14,7 +14,11 @@ let package = Package(
   dependencies: [
     .package(
       url: "https://github.com/eu-digital-identity-wallet/eudi-lib-ios-wallet-kit.git",
-      exact: "0.23.7"
+      exact: "0.34.4"
+    ),
+    .package(
+      url: "https://github.com/eu-digital-identity-wallet/av-lib-ios-longfellow-zkp.git",
+      exact: "0.15.0"
     ),
     .package(
       name: "logic-resources",
@@ -44,9 +48,24 @@ let package = Package(
         .product(
           name: "EudiWalletKit",
           package: "eudi-lib-ios-wallet-kit"
+        ),
+        .product(
+          name: "LongfellowZkp",
+          package: "av-lib-ios-longfellow-zkp"
         )
       ],
       path: "./Sources"
+    ),
+    .testTarget(
+      name: "logic-core-tests",
+      dependencies: [
+        "logic-core",
+        .product(
+          name: "EudiWalletKit",
+          package: "eudi-lib-ios-wallet-kit"
+        )
+      ],
+      path: "./Tests"
     )
   ]
 )
